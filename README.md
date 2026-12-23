@@ -1,6 +1,8 @@
 # NeuroSecretaryColab 🤖📝
 Автоматический нейро-секретарь для обработки деловых встреч
 
+«Это прототип (этап 1). Итоговая версия: [ссылка на новый репозиторий]».
+
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)

@@ -1,4 +1,4 @@
-# NeuroSecretaryColab 🤖📝
+# NeuroSecretaryColab 
 Автоматический нейро-секретарь для обработки деловых встреч
 
 «Это прототип (этап 1). Итоговая версия: https://github.com/BizziBerry/neuro-secretary ».
